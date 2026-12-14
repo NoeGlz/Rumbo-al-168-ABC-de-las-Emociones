@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>El ABC de las emociones | Rumbo al 168</title>
     <link rel="stylesheet" href="css/estilos.css">
+    <script src="javascript/idioma.js" defer></script>
 </head>
 <body>
     <header>
@@ -13,10 +14,11 @@
             <img src="src/logoCbtis168_top.png" alt="" class="cbtis168">
             <span>Rumbo al 168</span>
         </a>
-        <a href="aprender.php" class="hda">Aprender</a>
-        <a href="formulario.php" class="hda">Test Emocional</a>
-        <a href="resultados.php" class="hda">Resultados Test Emocional</a>
-        <a href="consejos.php" class="hda">Consejos</a>
+        <a href="aprender.php" class="hda" data-i18n="learn">Aprender</a>
+        <a href="formulario.php" class="hda" data-i18n="emotionalTest">Test Emocional</a>
+        <a href="resultados.php" class="hda" data-i18n="testResults">Resultados Test Emocional</a>
+        <a href="consejos.php" class="hda" data-i18n="tips">Consejos</a>
+        <button type="button" class="language-toggle" aria-label="Cambiar idioma a inglés">English</button>
         </div>
     </header>
 
